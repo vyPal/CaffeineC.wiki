@@ -62,3 +62,19 @@ Once the command has completed (should be pretty fast), you will be left with a 
 15
 ```
 Yay! Your first CaffeineC program.
+# Compiler options
+The compiler has multiple options that affect it's behaviour. Here is a list with some explanation and examples.
+## File output
+The `-o` option allows you to specify the file name for the compiled binary. This can even be a file name with a directory, for example `-o build/output` will copy the compile binary to the `build` folder and name the binary `output`.
+## No-Clean
+This option is very good for debugging. While the compiler is running, it creates a temporary directory, where it places multiple files that are required to compile the program. If the `-nc` option is used, the compiler will not remove the temporary direcotry or it's contents. It is useful if you want to have a look at what is happening.
+## Numbers as variables (joke)
+This option is only meant as a joke. It allows you to use numbers as names for variables. To use this, simply append `-nv` before the name of the file that is being compiled. This option allows you to write programs like this one:
+```
+var 1:int = 5;
+var 2:int = 10;
+var 3:int = 1 + 2;
+
+print 1 + 2 + 3;
+```
+Which will print `30` in the command line.
