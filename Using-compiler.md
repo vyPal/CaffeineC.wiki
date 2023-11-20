@@ -56,8 +56,6 @@ The compiler binary currently has only one subcommand, called `build`. To build 
 ```bash
 ./CaffeineC build demo.caffc
 ```
-> [!IMPORTANT]  
-> Don't forget to run this command in the root directory of the CaffeineC repository, otherwise it will not compile.
 Once the command has completed (should be pretty fast), you will be left with a new binary file named `output` in the directory where you ran the command. When you run this binary, you should get an output similair to this:
 ```log
 > ./output                                                       
